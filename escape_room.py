@@ -86,8 +86,8 @@ if not st.session_state.is_win:
         st.session_state.chat_log.append({"role": "system", "content": result})
 
         # 刷新页面
-        st.experimental_rerun()
+        st.rerun()
 else:
     if st.button("🔄 重新开始游戏"):
         st.session_state.clear()
-        st.experimental_rerun()
+        st.rerun()
